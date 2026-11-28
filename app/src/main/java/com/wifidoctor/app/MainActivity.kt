@@ -280,7 +280,7 @@ class MainActivity : Activity() {
     private fun openRouter(r: Analyzer.Report) {
         val tip = "ตั้ง Channel → 2.4GHz: ช่อง ${r.best24}  ·  5GHz: ช่อง ${r.best5}\n" +
             "มักอยู่ในเมนู Wireless / WLAN / WiFi → Channel แล้วกด Save หรือ Apply\n" +
-            "รหัสผ่านเราเตอร์มักติดอยู่ใต้ตัวเครื่อง"
+            "ชื่อผู้ใช้/รหัสผ่านอยู่บนสติกเกอร์ใต้เราเตอร์ (ZTE ของ NT มักใช้ชื่อผู้ใช้ admin)"
         startActivity(
             Intent(this, RouterActivity::class.java)
                 .putExtra("url", "http://${r.gateway}")
